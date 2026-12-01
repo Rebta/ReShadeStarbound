@@ -72,6 +72,7 @@ Arcana, yellow glass filtering the light and some snow:
 ### Sunrises and sunsets
 <img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/b1934914-ae94-4105-8e6f-76768d2d912b" />
 <img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/f54d4332-36c6-48ca-a6d0-a575455ff9d0" />
+This screenshot was taken before i add the water caustics...
 
 ### Ray casting and bouncing for all light sources for better big rooms and effects
 <img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/27e2ca13-f34d-4f97-989c-9da485931499" />
