@@ -54,70 +54,33 @@ These link directly to the latest build from the [Actions](https://github.com/Op
 ## Changes
 Note: Mods that use StarExtensions features often work with OpenStarbound, StarExtensions is deprecated.
 
-### Lighting
-**The lightmap generation has been moved off the main thread, and supports higher color range.**
-  * Point lights are now additive, which is more accurate - you'll notice that different lights mix together better!
-  * Object spread lights are auto-converted to a hybrid light which is 25% additive.
+The default shader is greater in quality and still runs well on a potato (test done on rtx3050 mobile 4GB GPU)
 
-### Assets
-* Assets can now run Lua scripts on load, and after all sources have been loaded.
-  * These scripts can modify, read, patch and create new assets!
-* Lua patch files now exist - **.patch.lua**
-  * These can patch JSON assets, as well as images!
-### Commands
-**View OpenStarbound commands with `/help`! You can also view them [here](https://github.com/OpenStarbound/OpenStarbound/blob/main/assets/opensb/help.config.patch)**
-  * Changes to vanilla commands:
-    * `/settileprotection`
-      * You can now specify as many dungeon IDs as you want: `/settileprotection 69 420 false`
-      * You can now specify a range: /settileprotection 0..65535 true
-    * `/admin`
-      * You can now admin other players: `/admin playerSpecifier` (requires OpenSB server)
-### Bug Fixes
-* Invalid character inventories are updated when loading in, allowing players to swap inventory mods with pre-existing characters.
-* Fix vanilla world file size bloating issue.
-* Modifying a single status property no longer re-networks every status property on the entity (server and client must be running at least OpenStarbound 0.15)
-### Misc
-* Player functions for saving/loading, modifying the humanoid identity, manipulating the inventory. [Documentation](https://github.com/OpenStarbound/OpenStarbound/tree/main/doc/lua/openstarbound)
-* Character swapping (rewrite from StarExtensions, currently command-only: `/swap name` case-insensitive, only substring required)
-* Custom user input support with a keybindings menu (rewrite from StarExtensions)
-* Positional Voice Chat that works on completely vanilla servers, uses Opus for crisp, HD audio (rewrite from StarExtensions)
-  * Both menus are made available in the options menu in this fork rather than as a chat command.
-* Multiple font support (switch fonts inline with `^font=name;`, **.ttf** and **.woff2** assets are auto-detected)
-  * **.woff2** fonts are much smaller than **.ttf**, [here's a web conversion tool](https://kombu.kanejaku.org/)!
-* Experimental changes to the storage of directives in memory to reduce copying - can reduce their impact on frametimes when very long directives are present
-  * Works especially well when extremely long directives are used for "vanilla multiplayer-compatible" creations, like [generated clothing](https://silverfeelin.github.io/Starbound-NgOutfitGenerator/) or custom items/objects.
-* Perfectly Generic Items will retain the data for what item they were if a mod is uninstalled, and will attempt to restore themselves if re-installed.
-* Musical instruments have their own volume slider in the options menu.
-* Players can use items while lounging
-* Mods can change which scriptPane the Matter Manipulator/Collections sidebar button opens, in [interface.config.patch](https://github.com/OpenStarbound/OpenStarbound/blob/main/assets/opensb/interface.config.patch).
-* Items can change their rarity border. [Documentation](https://github.com/OpenStarbound/OpenStarbound/blob/main/doc/json/openstarbound/items.md)
+### Water caustics and lights shifting hue:
+<img width="985" height="786" alt="image" src="https://github.com/user-attachments/assets/a9101e5b-f44d-43b3-a7e1-ec1eb7318cbe" />
 
-* Client-side tile placement prediction (rewrite from StarExtensions)
-  * You can also resize the placement area of tiles on the fly.
-* Support for placing foreground tiles with a custom collision type (rewrite from StarExtensions, requires OpenSB server)
-  * Additionally, objects can be placed under non-solid foreground tiles.
-  * Admin characters have unlimited and unobstructed interaction/placement ranges
+Arcana, yellow glass filtering the light and some snow:
+<img width="1281" height="915" alt="image" src="https://github.com/user-attachments/assets/1417b8ca-5ddf-4755-b2c0-4b7d6624ad45" />
 
-* Some minor polish to UI
-* The Skybox's sun now matches the system type you're currently in.
-  * Previously generated planets will not have this feature and will display the default sun.
-  * Modded system types require a patch to display their custom sun.
-  * You can also access the skybox sun scale and its default ray colors. For more details see, [sky.config.patch](https://github.com/OpenStarbound/OpenStarbound/blob/main/assets/opensb/sky.config.patch).
- 
-* Extended syntax for Lua.
-  * Compound operators (`+=`, `-=`, `*=`, `%=`, `/=`, `//=`, `..=`, `<<=`, `>>=`, `&=`, `|=`).
-  * Safe table navigation (`?.`,`?[`).
-  * `defer` statement.
+### Subsurface Scattering alike
+<img width="2077" height="1177" alt="image" src="https://github.com/user-attachments/assets/43c6e078-e68f-4727-a7c7-e317aed4d526" />
+<img width="775" height="784" alt="image" src="https://github.com/user-attachments/assets/d7837c56-c109-4191-bcff-e39d564ab04d" />
 
-**Discord:** reverse the text in the image and you will have the invite code (this is to prevent spam bots)
+### LightShafts
+<img width="1081" height="733" alt="image" src="https://github.com/user-attachments/assets/d38b4fce-a3af-46bf-ad87-79b070b0c92b" />
 
-<details>
-<summary>Directives</summary>
+### Sunrises and sunsets
+<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/b1934914-ae94-4105-8e6f-76768d2d912b" />
+<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/f54d4332-36c6-48ca-a6d0-a575455ff9d0" />
 
- <img width="380" height="70" alt="image" src="https://github.com/user-attachments/assets/9db11a89-0c32-4034-8555-68b54e5918a8" />
+### Ray casting and bouncing for all light sources for better big rooms and effects
+<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/27e2ca13-f34d-4f97-989c-9da485931499" />
 
+Arcana: Before
+<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/5788cb0c-0c7b-4db0-a75e-97e4d9c89402" />
 
-</details>
+Arcana: After (rtx on lmao)
+<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/fa451bcc-7545-4210-9dce-a8aac8255590" />
 
 </details>
 
