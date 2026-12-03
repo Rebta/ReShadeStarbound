@@ -1,56 +1,5 @@
 # OpenStarbound (+Reshade)
 
-<details>
-<summary><b>What is this?</b></summary>
- 
-By a truly unbelievable coincidence, I was out for a walk when I saw a small package fall off a truck ahead of me. Inside, I found the 1.4.4 [**Starbound source code**](https://archive.org/details/starbound_source_code).
-**OpenStarbound** is derived from that source code. It fixes many bugs, adds many new features and improves performance. <sup>there is only so much you can do to polish a turd, just play Terraria or something</sup>
-
-**Q:** Doesn't 'Open{game}' imply an engine reversed from scratch? (see Open.. [TTD](https://github.com/OpenTTD/OpenTTD), [RCT2](https://github.com/OpenRCT2/OpenRCT2), [MW](https://gitlab.com/OpenMW/openmw))
-
-**A:** yeah too late to change it now though. whoops
-
-
-</details>
-
-You must own Starbound for the game assets. The code is worked on whenever I rarely feel like it. Contributions are welcome!
-
-## Installation
-### Download the [latest stable release](https://github.com/OpenStarbound/OpenStarbound/releases/latest).
-The latest stable release is recommended, as the nightly build can have bugs.
-
-At the moment, you must copy the game assets (**packed.pak**) from your normal Starbound install to the OpenStarbound assets directory before playing. Optionally copy the `user` folder in the same directory as `packed.pak` to move the vanilla playable instrument songs over.
-
-OpenStarbound is a separate installation/executable than Starbound. You can copy your `storage` folder from Starbound to transfer your save data and settings. Launching OpenStarbound with Steam open will load your subscribed Steam mods. If you have any locally installed non-Steam mods, you may want to copy the `mods` folder as well.
-
-An installer is available for Windows. otherwise, extract the client/server zip for your platform and copy the game assets (packed.pak) to the OpenStarbound assets folder.
-
-</details>
-<details>
-<summary><b>Nightly Builds</b></summary>
- 
-These link directly to the latest build from the [Actions](https://github.com/OpenStarbound/OpenStarbound/actions?query=branch%3Amain) tab, main branch.
- 
-**Windows**
-[Installer](https://nightly.link/OpenStarbound/OpenStarbound/workflows/build/main/OpenStarbound-Windows-Installer.zip),
-[Client](https://nightly.link/OpenStarbound/OpenStarbound/workflows/build/main/OpenStarbound-Windows-Client.zip),
-[Server](https://nightly.link/OpenStarbound/OpenStarbound/workflows/build/main/OpenStarbound-Windows-Server.zip)
-
-### **notice: get Linux and macOS builds directly from the [Actions](https://github.com/OpenStarbound/OpenStarbound/actions?query=branch%3Amain) tab until the nightly.link service fixes things**
-
-**Linux**
-~~[Client](https://nightly.link/OpenStarbound/OpenStarbound/workflows/build/main/OpenStarbound-Linux-Clang-Client.tar.lz),~~
-~~[Server](https://nightly.link/OpenStarbound/OpenStarbound/workflows/build/main/OpenStarbound-Linux-Clang-Server.tar.lz)~~
-
-**macOS**
-~~[Intel](https://nightly.link/OpenStarbound/OpenStarbound/workflows/build/main/OpenStarbound-macOS-Intel-Client.tar.lz),~~
-~~[ARM](https://nightly.link/OpenStarbound/OpenStarbound/workflows/build/main/OpenStarbound-macOS-Silicon-Client.tar.lz)~~
-
----
-
-[All Nightly Builds](https://nightly.link/OpenStarbound/OpenStarbound/workflows/build/main)
-</details>
-
 ## Changes
 Note: Mods that use StarExtensions features often work with OpenStarbound, StarExtensions is deprecated.
 
